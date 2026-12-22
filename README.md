@@ -1,2 +1,2 @@
-# NBS-Music-Player
-NBS Music Player for Windows 
+# NBS-Media-Player
+NBS Media Player for Windows 
