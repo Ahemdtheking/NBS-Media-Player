@@ -3,13 +3,13 @@ NBS Media Player for Windows
 
 NBS Media Player
 
-Your music and videos, with your own style.
+Watch, listen, and make it yours.
 
-NBS Media Player is a media player from Noobytes Studio. It plays songs, videos and YouTube links, and lets you give every song its own picture.
+NBS Media Player is a Media player from Noobytes Studio for songs, movies, and YouTube links, with your own picture for every song and a theme to match your mood.
 
-=>What's new in version 2.5
-1. Floating controls in full screen: move the mouse and the controls appear. They hide after 6 seconds without movement.
-2. Full screen for songs: enjoy your song's picture across the whole screen, not only videos.
-3. Quick skipping: the Left and Right arrow keys jump 5 seconds back or forward.
-4. Separate libraries: songs and videos now have their own lists.
-5. Safer removing: the app asks before removing a song, video or link.
+What's new in version 2.6
+
+1. Movie mode: one menu with everything for watching a film.
+2. Video quality: choose from 144p up to 4K, depending on what the video offers.
+3. Viewing controls: playback speed, subtitles, audio tracks, picture shape, zoom, rotation, brightness and contrast.
+4. Screenshots: save a moment from a video to your Pictures folder.
