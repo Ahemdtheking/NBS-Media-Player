@@ -1,2 +1,2 @@
-version=v2.7
-url=https://github.com/Ahemdtheking/NBS-Media-Player/releases/download/v2.7/NBSMediaPlayer-Setup-2.7.exe
+version=v2.8
+url=https://github.com/Ahemdtheking/NBS-Media-Player/releases/download/v2.8/NBSMediaPlayer-Setup-2.8.exe
