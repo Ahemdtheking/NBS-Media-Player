@@ -1,3 +1,3 @@
-version=v3.2
-url=https://github.com/Ahemdtheking/NBS-Media-Player/releases/download/v3.2/NBSMediaPlayer-Setup-3.2-for-users.exe
-notes=QnVnIGZpeCENCg0KLT5Vc2VyIHJlcG9ydGVkIHVzIHRoYXQgYWZ0ZXIgZWRpdGluZyB3aGVuIGl0IHRpbWUgc2F2ZSB2aWRlbyBvciBhdWRpbyBmaWxlLCBTYXZpbmcgdGFraW5nIGZvcmV2ZXIuIFdlIGZpeGVkIGl0LiBFbmpveSE=
+version=v3.3
+url=https://github.com/Ahemdtheking/NBS-Media-Player/releases/download/v3.3/NBSMediaPlayer-Setup-3.3-for-users.exe
+notes=
