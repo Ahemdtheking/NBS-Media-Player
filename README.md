@@ -2,13 +2,13 @@
 
 **Play it, organise it, edit it.**
 
-NBS Media Player is a Windows player from Noobytes Studio for songs, videos and YouTube links, with custom pictures, themes, a searchable library and a built-in editor.
+NBS Media Player is a Media player from Noobytes Studio for songs, videos and YouTube links, with custom pictures, themes, a searchable library and a built-in editor.
 
 **Latest version:** 3.4
 
 ## What’s new
 
-**In 3.2**
+**In 3.4**
 - **Much faster saving** in the editor. Many cuts now save in seconds, with a progress bar.
 
 **Recently added**
