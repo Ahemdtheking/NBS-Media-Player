@@ -4,7 +4,7 @@
 
 NBS Media Player is a Windows player from Noobytes Studio for songs, videos and YouTube links, with custom pictures, themes, a searchable library and a built-in editor.
 
-**Latest version:** 3.2
+**Latest version:** 3.4
 
 ## What’s new
 
@@ -40,7 +40,7 @@ NBS Media Player is a Windows player from Noobytes Studio for songs, videos and 
 ## Download and install
 
 1. Open the **Releases** page of this repository.
-2. Download `NBSMediaPlayer-Setup-3.2.exe` (about 90 MB).
+2. Download `NBSMediaPlayer-Setup-3.4.exe` (about 90 MB).
 3. Run it and follow the setup steps.
 
 The installer is not code-signed. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**.
